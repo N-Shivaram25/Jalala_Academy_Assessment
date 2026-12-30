@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  font-family: var(--font);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  --font: 'Inter', sans-serif;
+  --primary: #2786b5;
+  --primary-hover: #1d739e;
+  --sidebar: #202d35;
+  --app-bg: #edf2f7;
+  --surface: #fff;
+  --surface-alt: #f3f7f9;
+  --text: #263746;
+  --muted: #788892;
+  --border: #e1e8ed;
+  --border-light: #edf1f3;
+  color: var(--text);
+  background: var(--app-bg);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --app-bg: #172229;
+  --surface: #202e36;
+  --surface-alt: #293a43;
+  --text: #e4edf1;
+  --muted: #a0b0b8;
+  --border: #394b55;
+  --border-light: #31434c;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; min-height: 100%; background: var(--app-bg); }
+body { min-width: 320px; min-height: 100vh; margin: 0; }
+button, input, select { font: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #66aeca; outline-offset: 2px; }
+::selection { color: #15384a; background: #c4e3ef; }
